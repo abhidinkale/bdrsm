@@ -1,0 +1,9 @@
+[package]
+name = "bdrsm"
+version = "0.1.0"
+edition = "2021"
+description = "Left-Brace Operational Transformation Collapse (BDRSM): causal non-Abelian composition with Abelian additive concurrent merging"
+
+[profile.release]
+opt-level = 3
+lto = true
